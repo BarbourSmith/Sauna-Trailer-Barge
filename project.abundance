@@ -11487,8 +11487,8 @@
                 },
                 {
                   "atomType": "Fusion",
-                  "x": 0.6,
-                  "y": 0.6,
+                  "x": 0.6011,
+                  "y": 0.5944,
                   "uniqueID": "id-136610",
                   "ioValues": [
                     {
@@ -11498,6 +11498,10 @@
                     {
                       "name": "Shape 3",
                       "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "simplify",
+                      "ioValue": true
                     }
                   ],
                   "unionType": "Fusion"
@@ -12715,8 +12719,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.4,
-          "y": 0.9,
+          "x": 0.3976,
+          "y": 0.9099,
           "uniqueID": "id-139985",
           "ioValues": [
             {
