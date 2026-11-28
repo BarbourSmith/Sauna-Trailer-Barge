@@ -21,7 +21,9 @@
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
 |Razo White Oak Wood Floor Register, Drop in Vent Cover with Damper|1|$25.50|[Amazon](https://www.amazon.com/Razo-Register-Opening-Thickness-Unfinished/dp/B0BLYWKLPW/ref=sr_1_4_sspa?crid=87PNO3LVJSSZ&dib=eyJ2IjoiMSJ9.98KO7YhoQRsLBqLqLQeeS7Tdf_J5PMeerdK8YISpDAhR_JT_7Sb7fycsvamRaK6V9sQ1zwVXBCI0CDbYWnfx42pNBJckrOaKuf4gsAdT-u6XV-DY4YViQUGmbhtkW1gBtu3TxZUU0wOTnGMGTv8CCWfrRHxrO3bORNp7nhk1fIRGnLZLkfOpEvj_HYwX-sQXDGV1tJVQfAJjoHB0GwwArCU-9Gx0W7TXvUwIDFq1qSpxKzIE1MmtTaa7uJmCzLN6Joxd65D4rhu8l4r1z_Whc2g_2Rg_m14zeoXudag35Pg.sLiT_7Q3PXPzndU4hLyUVunyYRqSzBTxzEHkz8IXu_Y&dib_tag=se&keywords=wood%2Bfloor%2Bregister%2Bdamper&qid=1769193267&sprefix=wood%2Bfloor%2Bregister%2Bdampe%2Caps%2C184&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&tag=maslowcnc01-20)|
+|Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |24 Volt Servo|2|$89.70|[Amazon](https://www.amazon.com/dp/B0DFWQD5JL?tag=maslowcnc01-20)|
-|Total: |269|$357.94| |
+|AMBIPASION 12 in LED anchor/stern light, fold-down, white (12-24V)|1|$12.74|[Amazon](https://www.amazon.com/dp/B0DPHNV4QZ?tag=maslowcnc01-20)|
+|Total: |271|$383.47| |
 
 _Amazon links in this list are affiliate links to fund development_
