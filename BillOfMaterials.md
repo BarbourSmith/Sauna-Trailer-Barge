@@ -13,9 +13,11 @@
 |End Cap|1|$0.00||
 |8' 2x6 Trex Board|16|$0.00||
 |Home Depot U Bolt|4|$19.96||
-|25mm M3 Bolt|8|$0.00||
+|25mm M3 Bolt|32|$0.00||
 |M2.5x6mm Bolt|34|$0.00||
 |1.25in screw|20|$0.00||
+|M3 nylon-insert locknut, stainless|24|$0.00||
+|40mm M3 Bolt|2|$0.00||
 |96 2x6|3|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
@@ -25,6 +27,6 @@
 |24 Volt Servo|2|$89.70|[Amazon](https://www.amazon.com/dp/B0DFWQD5JL?tag=maslowcnc01-20)|
 |AMBIPASION 12 in LED anchor/stern light, fold-down, white (12-24V)|1|$12.74|[Amazon](https://www.amazon.com/dp/B0DPHNV4QZ?tag=maslowcnc01-20)|
 |#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|2|$21.94|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
-|Total: |273|$405.41| |
+|Total: |323|$405.41| |
 
 _Amazon links in this list are affiliate links to fund development_

@@ -7900,6 +7900,10 @@
             {
               "name": "Shape6",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape7",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -43560,7 +43564,7 @@
                       "ioValues": [
                         {
                           "name": "diameter",
-                          "ioValue": 59.9
+                          "ioValue": 59.59
                         }
                       ]
                     },
@@ -43572,7 +43576,7 @@
                       "ioValues": [
                         {
                           "name": "diameter",
-                          "ioValue": 16
+                          "ioValue": 58.67
                         }
                       ]
                     },
@@ -43588,7 +43592,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 64.15
+                          "ioValue": 31.79
                         },
                         {
                           "name": "yDist",
@@ -43620,6 +43624,10 @@
                           "ioValue": "__GEOMETRY_INPUT__"
                         },
                         {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
                           "name": "Shape 1",
                           "ioValue": "__GEOMETRY_INPUT__"
                         },
@@ -43630,6 +43638,48 @@
                         {
                           "name": "Shape3",
                           "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Circle",
+                      "x": 0.15,
+                      "y": 0.8,
+                      "uniqueID": "id-378909",
+                      "ioValues": [
+                        {
+                          "name": "diameter",
+                          "ioValue": 40.8
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.35,
+                      "y": 0.8,
+                      "uniqueID": "id-378912",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 52.34
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
                         }
                       ]
                     }
@@ -43654,6 +43704,16 @@
                       "ap2Name": "number or geometry",
                       "ap1ID": "id-346619",
                       "ap2ID": "id-346605"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-378909",
+                      "ap2ID": "id-378912"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-378912",
+                      "ap2ID": "id-346619"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -44455,15 +44515,15 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -520
+                  "ioValue": -568.81
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -1210
+                  "ioValue": -1239.2
                 },
                 {
                   "name": "zDist",
-                  "ioValue": -38
+                  "ioValue": -31.75
                 }
               ]
             },
@@ -44479,15 +44539,15 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -520
+                  "ioValue": -568.81
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 1207
+                  "ioValue": 1239.2
                 },
                 {
                   "name": "zDist",
-                  "ioValue": -38
+                  "ioValue": -31.75
                 }
               ]
             },
@@ -48872,6 +48932,41 @@
                 }
               ],
               "fileTypeVersion": 1
+            },
+            {
+              "atomType": "ExtractTag",
+              "x": 0.94,
+              "y": 0.6,
+              "uniqueID": "id-378905",
+              "name": "Extract printed, lower fender, Untagged, Not Keep Out",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "tagIndex": 0,
+              "selectedTags": [
+                "printed",
+                "lower fender"
+              ],
+              "includeUntagged": true,
+              "notKeepOut": true
+            },
+            {
+              "atomType": "Readme",
+              "x": 0.94,
+              "y": 0.15,
+              "uniqueID": "id-378943",
+              "name": "README",
+              "ioValues": [
+                {
+                  "name": "value",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "readMeText": "## Corner Fenders\n\n3D-printed corner fenders from [Boat_corner](https://abundance.maslowcnc.com/BarbourSmith/Boat_corner) on all four corners of the frame, an upper and a mirrored lower fender at each, each fender held by three M3 x 25 mm screws with nylon locknuts. Port bow and starboard stern use the fender as modeled in Boat_corner; starboard bow and port stern use its mirror image. Frame Height sets how far below the upper fender the lower one sits.\n\nThe bow fenders carry the Sebnux side lights on their outboard faces, lens end forward. Each light is held by a 40 mm Thread_In_M3 bolt through the light's screw hole, threaded 12 mm into the fender, and its wire drops from the grommet down a groove in the fender face, hidden under the light, to the fender's bottom edge. The light outline and hole positions were measured from a photo of the light's back (102.5 mm long). Nav Light Mount places the bolt and groove with the light's big end 11 mm aft of the bow face and its centerline 31.75 mm below the frame top; the lights in Sebnux Bow Lights are placed to match, so move both together.",
+              "global": true
             }
           ],
           "allConnectors": [
@@ -48949,6 +49044,16 @@
               "ap2Name": "Stern Set",
               "ap1ID": "id-378828",
               "ap2ID": "id-378858"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-378858",
+              "ap2ID": "id-378905"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-378905",
+              "ap2ID": "id-378117"
             }
           ],
           "fileTypeVersion": 1
@@ -49053,6 +49158,11 @@
         {
           "ap2Name": "Shape5",
           "ap1ID": "id-346595",
+          "ap2ID": "id-117746"
+        },
+        {
+          "ap2Name": "Shape6",
+          "ap1ID": "id-378115",
           "ap2ID": "id-117746"
         }
       ],
