@@ -24,6 +24,7 @@
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |24 Volt Servo|2|$89.70|[Amazon](https://www.amazon.com/dp/B0DFWQD5JL?tag=maslowcnc01-20)|
 |AMBIPASION 12 in LED anchor/stern light, fold-down, white (12-24V)|1|$12.74|[Amazon](https://www.amazon.com/dp/B0DPHNV4QZ?tag=maslowcnc01-20)|
-|Total: |271|$383.47| |
+|#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|1|$10.97|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
+|Total: |272|$394.44| |
 
 _Amazon links in this list are affiliate links to fund development_
