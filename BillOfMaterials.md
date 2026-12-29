@@ -10,7 +10,9 @@
 |Lath|2|$0.00||
 |36 Inch Aluminum Sheet|2|$112.00||
 |Door Hinge|2|$0.00||
+|50.8mm 1/4 20 bolt|8|$4.00||
 |End Cap|1|$0.00||
+|Corrugated metal roofing, dark grey, 76 mm (3 in) waves: covers 2.77 m long x 5.05 m around|1|$0.00||
 |8' 2x6 Trex Board|16|$0.00||
 |Home Depot U Bolt|4|$19.96||
 |25mm M3 Bolt|32|$0.00||
@@ -41,8 +43,10 @@
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
 |#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|2|$21.94|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
+|1/4-20 hex nut, zinc|8|$1.36|https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Hex-Nut-10-Pack-824561/314745701|
+|1/4 in x 1-1/4 in fender washer, zinc|16|$4.48|https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Steel-Fender-Washer-6-per-Pack-802421/204276338|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |358|$2611.54| |
+|Total: |391|$2621.38| |
 
 _Amazon links in this list are affiliate links to fund development_
