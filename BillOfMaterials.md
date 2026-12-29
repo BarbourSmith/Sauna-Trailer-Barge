@@ -29,7 +29,9 @@
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
-|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
+|Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
+|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
+|Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
 |Razo White Oak Wood Floor Register, Drop in Vent Cover with Damper|1|$25.50|[Amazon](https://www.amazon.com/Razo-Register-Opening-Thickness-Unfinished/dp/B0BLYWKLPW/ref=sr_1_4_sspa?crid=87PNO3LVJSSZ&dib=eyJ2IjoiMSJ9.98KO7YhoQRsLBqLqLQeeS7Tdf_J5PMeerdK8YISpDAhR_JT_7Sb7fycsvamRaK6V9sQ1zwVXBCI0CDbYWnfx42pNBJckrOaKuf4gsAdT-u6XV-DY4YViQUGmbhtkW1gBtu3TxZUU0wOTnGMGTv8CCWfrRHxrO3bORNp7nhk1fIRGnLZLkfOpEvj_HYwX-sQXDGV1tJVQfAJjoHB0GwwArCU-9Gx0W7TXvUwIDFq1qSpxKzIE1MmtTaa7uJmCzLN6Joxd65D4rhu8l4r1z_Whc2g_2Rg_m14zeoXudag35Pg.sLiT_7Q3PXPzndU4hLyUVunyYRqSzBTxzEHkz8IXu_Y&dib_tag=se&keywords=wood%2Bfloor%2Bregister%2Bdamper&qid=1769193267&sprefix=wood%2Bfloor%2Bregister%2Bdampe%2Caps%2C184&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&tag=maslowcnc01-20)|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
@@ -43,11 +45,12 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
 |#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|2|$21.94|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
 |1/4-20 hex nut, zinc|8|$1.36|https://www.homedepot.com/p/Everbilt-1-4-in-20-Zinc-Hex-Nut-10-Pack-824561/314745701|
 |1/4 in x 1-1/4 in fender washer, zinc|16|$4.48|https://www.homedepot.com/p/Everbilt-1-4-in-x-1-1-4-in-Zinc-Plated-Steel-Fender-Washer-6-per-Pack-802421/204276338|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |820|$2621.38| |
+|Total: |834|$2833.14| |
 
 _Amazon links in this list are affiliate links to fund development_
