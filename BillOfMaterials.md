@@ -3,7 +3,7 @@
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
 |Harbor Frieght Trailer|1|$0.00||
-|New Item|151|$0.00||
+|New Item|81|$0.00||
 |Floor Tile|3|$0.00||
 |5x14mm wood screw|10|$0.00||
 |LED Light Strip|2|$0.00||
@@ -43,6 +43,6 @@
 |#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|2|$21.94|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |428|$2611.54| |
+|Total: |358|$2611.54| |
 
 _Amazon links in this list are affiliate links to fund development_
